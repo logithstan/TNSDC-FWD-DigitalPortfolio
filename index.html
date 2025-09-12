@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V Logith - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0d1117;
+      --text-light: #e6edf3;
+      --accent: #00e0ff;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: rgba(13, 17, 23, 0.9);
+      backdrop-filter: blur(6px);
+      z-index: 1000;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: var(--text-light);
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 80vh;
+      text-align: center;
+      padding: 2rem;
+    }
+    .hero img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+    .hero p {
+      margin: 0.5rem 0 1rem;
+      font-size: 1.1rem;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+      padding: 0.8rem 1.5rem;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 0 15px var(--accent);
+      transition: transform 0.2s;
+    }
+    .btn-primary:hover {
+      transform: scale(1.05);
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .projects-section {
+  background: #f5f5f5; /* light minimal background */
+  color: #000; /* black text */
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+.projects-section h2 {
+  color: #000;
+}
+
+.highlight-link {
+  color: #ffffff;
+  background: #000; /* black pill-style button */
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s;
+}
+
+.highlight-link:hover {
+  background: #00e0ff; /* matches your accent */
+  color: #000;
+}
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+      color: var(--accent);
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .skill-card {
+      background: #161b22;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 224, 255, 0.1);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, textarea {
+      padding: 0.8rem;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+    @media (max-width: 600px) {
+      nav {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h3>V Logith</h3>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <img src="logith .jpg" alt="V Logith">
+  <h1>V Logith</h1>
+  <p>Welcome to my profile — glad you’re here! 👋</p>
+  <a href="#about" class="btn-primary">Learn more about me</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I’m a Computer Science student passionate about web development, problem-solving, and creating useful tools.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card"><strong>Python</strong><br>Automation, OOP, Problem Solving</div>
+    <div class="skill-card"><strong>C++</strong><br>STL, Pointers, Algorithms</div>
+    <div class="skill-card"><strong>HTML & CSS</strong><br>Responsive Layouts</div>
+    <div class="skill-card"><strong>JavaScript</strong><br>DOM, Events</div>
+  </div>
+</section>
+
+<section id="projects" class="projects-section">
+  <h2>Projects</h2>
+  <p>Check out my 
+    <a href="https://github.com/logithstan/TNSDC-FWD-DigitalPortfolio" style="margin-right:5px;" target="_blank" class="highlight-link">
+      GitHub
+    </a> 
+       for my work!
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  Made with ❤️ by V Logith — Stylish Portfolio
+</footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = this.name.value;
+    const email = this.email.value;
+    const message = this.message.value;
+    window.location.href = `mailto:stanleylogith@gmail.com?subject=Portfolio Contact from ${encodeURIComponent(name)}&body=${encodeURIComponent(message)}%0AEmail:%20${encodeURIComponent(email)}`;
+  });
+</script>
+
+</body>
+</html>
+
